@@ -2,8 +2,9 @@
 
 ## Requirements
 
-- **PHP 8.1 or later.** [Fibers](https://www.php.net/manual/en/language.fibers.php)
-  were added to the language in PHP 8.1, and FiberLoops is built directly on them.
+- **PHP 8.2 or later.** [Fibers](https://www.php.net/manual/en/language.fibers.php)
+  were added to the language in PHP 8.1, and FiberLoops is built directly on them;
+  the package itself requires PHP 8.2 or later.
   There is **no extension to install** — fibers are part of core PHP.
 
 You can confirm your version with:
@@ -71,7 +72,8 @@ If you see that line, you are ready for the [Quick Start](Quick-Start).
 
 ## Versioning
 
-The package follows [Semantic Versioning](https://semver.org). The `2.x` line
-requires PHP 8.1+ and exposes the API documented throughout this wiki. See the
+The package follows [Semantic Versioning](https://semver.org). Version
+3.0.0 and later require PHP 8.2+ (support for PHP 8.1 was dropped in 3.0.0) and expose the
+API documented throughout this wiki. See the
 [Changelog](https://github.com/InitPHP/FiberLoops/blob/main/CHANGELOG.md) for what
 changed between releases.

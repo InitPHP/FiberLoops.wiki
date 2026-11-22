@@ -117,9 +117,9 @@ the same `Fiber` instance to two places. See
 
 ## Composer says the package needs a newer PHP
 
-**Cause.** FiberLoops requires **PHP 8.1+** (fibers do not exist before 8.1).
+**Cause.** FiberLoops requires **PHP 8.2+** (fibers do not exist before 8.1).
 
-**Fix.** Upgrade PHP to 8.1 or later, then `composer require initphp/fiber-loops`.
+**Fix.** Upgrade PHP to 8.2 or later, then `composer require initphp/fiber-loops`.
 Check your version with `php -v`.
 
 ## Still stuck?

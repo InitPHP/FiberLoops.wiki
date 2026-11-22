@@ -6,19 +6,19 @@ uses the loop.
 ## Testing the package
 
 FiberLoops ships a PHPUnit suite with **100% line coverage** of `src`, plus
-PHPStan (level 8) and PHP-CS-Fixer (PSR-12). Composer exposes the usual scripts:
+PHPStan (level 8) and PHP-CS-Fixer (PER-CS). Composer exposes the usual scripts:
 
 ```bash
 composer install
 
 composer test        # run PHPUnit
 composer stan        # run PHPStan
-composer cs-check    # check PSR-12 (no changes)
-composer cs-fix      # apply PSR-12 fixes
+composer cs-check    # check PER-CS (no changes)
+composer cs-fix      # apply PER-CS fixes
 composer ci          # cs-check + stan + test, the full local gate
 ```
 
-CI runs the same gate on PHP 8.1, 8.2, 8.3 and 8.4 (plus a lowest-dependency leg)
+CI runs the same gate on PHP 8.2, 8.3, 8.4 and 8.5 (plus a lowest-dependency leg on 8.2)
 on every push and pull request.
 
 ## Testing your own loop code

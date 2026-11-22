@@ -39,7 +39,9 @@ user: 42 / Ada
 ```
 
 This works no matter how many times the task yields — there is no special case for
-"awaiting from outside the loop."
+"awaiting from outside the loop." (Releases before 2.0.0 threw
+`FiberError: Cannot suspend outside of a fiber` when the task yielded more than
+once; that was fixed in 2.0.0.)
 
 ## From inside a task
 

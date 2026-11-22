@@ -56,7 +56,7 @@ That single idea — *cooperative yielding* — is the whole library.
 | A cooperative scheduler: tasks take turns when they yield | A preemptive one: nothing interrupts a running task |
 | Concurrency on one thread (interleaved progress) | Parallelism (work running on multiple cores) |
 | A primitive you build reactors, pipelines and state machines on | A full async runtime like [ReactPHP](https://reactphp.org) or [Amp](https://amphp.org) |
-| Dependency-free, ~90 lines, PHP 8.1+ | An I/O event loop with stream/timer polling |
+| Dependency-free, under 100 lines of code, PHP 8.2+ | An I/O event loop with stream/timer polling |
 
 ## Start here
 
@@ -70,7 +70,7 @@ runnable script, and the output shown beneath it is the program's real output.**
 
 ## Requirements
 
-- PHP **8.1+** — fibers are a core language feature since 8.1, so there is nothing
+- PHP **8.2+** — fibers are a core language feature since 8.1, so there is nothing
   else to install.
 
 ## Links

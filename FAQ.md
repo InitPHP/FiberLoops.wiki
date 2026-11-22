@@ -59,7 +59,7 @@ each write into a shared array. See
 
 ### Do I need a PHP extension?
 
-No. Fibers are part of core PHP since 8.1. The only requirement is **PHP 8.1+**.
+No. Fibers are part of core PHP since 8.1. The only requirement is **PHP 8.2+**.
 
 ### Why fibers instead of generators?
 
